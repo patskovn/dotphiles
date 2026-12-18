@@ -7,6 +7,7 @@ eval "$(/opt/homebrew/bin/brew shellenv)"
 fish_add_path -gaP ~/.local/bin        # pipx, Claude Code and other user binaries
 fish_add_path -gP ~/.local/opt/claude
 fish_add_path -gaP ~/.docker/bin       # Docker Desktop
+fish_add_path -gaP /opt/homebrew/opt/rustup/bin  # cargo and rustc (Homebrew's rustup is keg-only)
 
 # Found commands in blue (fish >= 4.3 defaults to plain text)
 set -g fish_color_command blue
